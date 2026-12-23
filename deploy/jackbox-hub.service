@@ -1,0 +1,16 @@
+[Unit]
+Description=Jackbox Hub (Bun LAN party game server)
+After=network.target
+
+[Service]
+Type=simple
+# Edit these two paths for the install location on the Leap mini PC.
+WorkingDirectory=/home/user/jackbox-ripoff
+ExecStart=/home/user/.bun/bin/bun src/server.ts
+Restart=on-failure
+RestartSec=3
+Environment=PORT=3000
+Environment=HOST=0.0.0.0
+
+[Install]
+WantedBy=multi-user.target

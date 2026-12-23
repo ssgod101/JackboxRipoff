@@ -1,0 +1,50 @@
+main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+#join-form {
+  display: grid;
+  gap: 16px;
+}
+
+#join-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 600;
+}
+
+#room-code {
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  letter-spacing: 0.2em;
+}
+
+#game-state h2 {
+  font-size: 1.8rem;
+  margin: 0 0 16px;
+}
+
+.choice-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.choice-grid button {
+  font-size: 1.2rem;
+  padding: 18px;
+  text-align: left;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid #3a3a55;
+}
+
+.choice-grid button.locked {
+  background: var(--accent);
+  color: var(--accent-text);
+}
+
+.choice-grid button:disabled {
+  opacity: 0.6;
+}

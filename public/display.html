@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jackbox Hub — Display</title>
+    <link rel="stylesheet" href="/assets/shared.css" />
+    <link rel="stylesheet" href="/assets/display.css" />
+  </head>
+  <body>
+    <main>
+      <section id="lobby">
+        <h1>Jackbox Hub</h1>
+        <p class="join-line">
+          Join at <strong id="join-url">…</strong>
+          <span>room code <strong id="room-code">…</strong></span>
+        </p>
+        <img id="qr" alt="QR code for the join page" />
+        <div class="columns">
+          <div>
+            <h2>Players (<span id="player-count">0</span>)</h2>
+            <ul id="player-list"></ul>
+          </div>
+          <div>
+            <h2>Pick a game</h2>
+            <div id="game-list"></div>
+          </div>
+        </div>
+        <p class="error" id="error"></p>
+      </section>
+
+      <section id="game" class="hidden">
+        <div id="game-state"></div>
+        <div class="host-controls">
+          <button id="advance-btn" type="button">Advance</button>
+          <button id="end-btn" type="button">End game</button>
+        </div>
+      </section>
+    </main>
+    <script src="/assets/ws-client.js"></script>
+    <script src="/assets/display.js"></script>
+  </body>
+</html>

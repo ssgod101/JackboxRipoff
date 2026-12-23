@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jackbox Hub — Join</title>
+    <link rel="stylesheet" href="/assets/shared.css" />
+    <link rel="stylesheet" href="/assets/player.css" />
+  </head>
+  <body>
+    <main>
+      <form id="join-form">
+        <h1>Join the game</h1>
+        <label>
+          Room code
+          <input id="room-code" name="room-code" autocomplete="off" autocapitalize="characters" required />
+        </label>
+        <label>
+          Your name
+          <input id="name" name="name" autocomplete="off" maxlength="20" required />
+        </label>
+        <button type="submit">Join</button>
+        <p class="error" id="error"></p>
+      </form>
+
+      <section id="waiting" class="hidden">
+        <h1>You're in!</h1>
+        <p>Waiting for the host to pick a game…</p>
+        <p id="roster"></p>
+      </section>
+
+      <section id="game" class="hidden">
+        <div id="game-state"></div>
+      </section>
+    </main>
+    <script src="/assets/ws-client.js"></script>
+    <script src="/assets/player.js"></script>
+  </body>
+</html>
