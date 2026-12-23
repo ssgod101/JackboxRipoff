@@ -13,8 +13,8 @@ bun src/server.ts
 The terminal prints the LAN URL(s) and a 4-character room code. Open
 `<url>/display` on the big screen and `<url>` on phones, then enter the code.
 
-On the test host (openSUSE Leap 16.0 mini PC, `192.168.100.66`) the URLs are
-`http://192.168.100.66:3000` and `http://192.168.100.66:3000/display`. If
+On the test host (openSUSE Leap 16.0 container, `192.168.100.2`) the URLs are
+`http://192.168.100.2:3000` and `http://192.168.100.2:3000/display`. If
 firewalld is enabled, open the port first:
 
 ```bash
